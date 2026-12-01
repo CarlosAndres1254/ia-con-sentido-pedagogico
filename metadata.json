@@ -1,0 +1,6 @@
+{
+  "name": "IA con sentido pedagógico",
+  "description": "Portafolio web de recursos educativos digitales para la ruta de formación docente en uso pedagógico, crítico y ético de la inteligencia artificial generativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
